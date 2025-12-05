@@ -1,0 +1,61 @@
+% ==========================================
+% BAB I PENDAHULUAN
+% ==========================================
+\chapter{PENDAHULUAN}
+\label{chap:pendahuluan}
+% --- Latar Belakang ---
+\section{Latar Belakang}
+Pada era industri 4.0, \textit{Internet of Things} (IoT) telah menjadi komponen kunci dalam menghubungkan perangkat dan sistem untuk meningkatkan efisiensi operasional. Namun, dengan meningkatnya jumlah perangkat yang terhubung, tantangan terkait \textit{bottleneck} pada jaringan dan sistem menjadi semakin signifikan. \textit{Bottleneck} adalah kondisi ketika kapasitas suatu sistem atau jaringan tidak mampu menangani volume data yang masuk sehingga menyebabkan penurunan kinerja secara keseluruhan. \textit{Bottleneck} ini dapat menyebabkan penurunan kinerja sistem, keterlambatan dalam pengiriman data, dan bahkan kegagalan sistem secara keseluruhan \cite{mdpi2024_machines_760}.
+\newline \newline
+Beberapa solusi telah diusulkan untuk mengatasi masalah \textit{bottleneck} ini dengan mendeteksi dan mengelola lalu lintas data secara efisien. Salah satu pendekatan yang menjanjikan adalah penggunaan \textit{dynamic load balancing} untuk mendistribusikan beban kerja secara merata di antara perangkat yang terhubung \cite{ieee2024_access_3516362}.
+\newline \newline
+Pendekatan yang diusulkan oleh Ala'anzy melalui algoritma \textit{Optimized Load Balancing} (OLB) berbasis \textit{fog computing} mampu meningkatkan kinerja sistem IoT dengan menyesuaikan distribusi beban secara dinamis berdasarkan kondisi lalu lintas dan kapasitas komputasi setiap \textit{node} sehingga mengurangi latensi, konsumsi energi, serta meningkatkan efisiensi jaringan pada sistem IoT \cite{ieee2024_access_3516362}. Namun, pendekatan ini juga memiliki keterbatasan, seperti potensi \textit{overhead} komputasi saat skala jaringan membesar dan ketergantungan pada akurasi data lalu lintas dan kapasitas \textit{node}.
+\newline \newline
+Maka, diperlukan metode yang lebih ringan dan efisien seperti \textit{Lightweight Load Balancing} yang mampu menjaga kestabilan performa jaringan tanpa menambah kompleksitas perhitungan, sehingga dapat diterapkan secara optimal pada lingkungan \textit{Industrial Internet of Things (IIoT)} yang menuntut keandalan tinggi, latensi rendah, serta skalabilitas yang adaptif.
+
+
+
+% --- Rumusan Masalah ---
+\section{Rumusan Masalah}
+Dengan semakin meningkatnya kompleksitas dan volume data yang dihasilkan oleh perangkat-perangkat \textit{Industrial Internet of Things} (IIoT), sistem jaringan sering menghadapi tantangan signifikan berupa \textit{bottleneck} yang dapat menghambat kinerja operasional secara keseluruhan. Kondisi ini menunjukkan bahwa solusi \textit{load balancing} yang ada saat ini, meskipun efektif dalam mendistribusikan beban kerja, sering kali menimbulkan \textit{overhead} komputasi yang tinggi dan ketergantungan pada data lalu lintas yang akurat.
+\newline \newline
+Masalah ini penting untuk diselesaikan karena \textit{bottleneck} dapat berdampak pada keterlambatan respons sistem, penurunan efisiensi operasional, dan potensi kegagalan sistem yang dapat merugikan industri secara signifikan. 
+\newline \newline
+Oleh karena itu, diperlukan pendekatan \textit{Lightweight Load Balancing} yang lebih sederhana dan efisien, yang mampu menjaga kestabilan performa jaringan IIoT tanpa menambah kompleksitas perhitungan. Pendekatan ini diharapkan dapat mengoptimalkan distribusi beban kerja secara adaptif, sehingga meningkatkan keandalan, mengurangi latensi, dan memastikan skalabilitas sistem secara keseluruhan.
+\newline \newline
+Rumusan masalah yang akan dibahas dalam tugas akhir ini meliputi:
+\begin{enumerate}
+\item	Bagaimana mendeteksi dan mengatasi \textit{bottleneck} pada \textit{load balancer} sistem \textit{Industrial Internet of Things} (IIoT) secara efisien?
+\item	Bagaimana merancang mekanisme \textit{Lightweight Load Balancing} yang mampu mendistribusikan beban kerja secara optimal tanpa menambah kompleksitas komputasi?
+\item	Sejauh mana pendekatan \textit{Lightweight Load Balancing} dapat meningkatkan kinerja sistem IIoT dibandingkan metode \textit{load balancing} konvensional?
+\end{enumerate}
+
+% --- Tujuan ---
+\section{Tujuan}
+Tujuan dari pelaksanaan tugas akhir ini adalah untuk merancang dan mengimplementasikan mekanisme \textit{Lightweight Load Balancing} yang efektif dalam mengatasi \textit{bottleneck} pada sistem \textit{Industrial Internet of Things} (IIoT). Secara spesifik, tujuan yang ingin dicapai meliputi:
+\begin{enumerate}
+\item	Mendeteksi dan mengatasi \textit{bottleneck} pada pada \textit{load balancer} sistem IIoT secara efisien.
+\item	Merancang mekanisme \textit{Lightweight Load Balancing} yang mampu mendistribusikan beban kerja secara optimal tanpa menambah kompleksitas komputasi.
+\item	Mengevaluasi efektivitas pendekatan \textit{Lightweight Load Balancing} dalam meningkatkan kinerja sistem IIoT dibandingkan dengan metode \textit{load balancing} konvensional.
+\end{enumerate}
+
+% --- Batasan Masalah ---
+\section{Batasan Masalah}
+Tugas akhir ini dibatasi pada beberapa aspek untuk memastikan fokus dan kelayakan pelaksanaan tugas akhir. Batasan-batasan tersebut meliputi:
+\begin{enumerate}
+\item   Implementasi dan pengujian mekanisme \textit{Lightweight Load Balancing} akan dilakukan pada lingkungan simulasi yang merepresentasikan sistem \textit{Industrial Internet of Things} (IIoT), bukan pada sistem nyata.
+\item   Fokus tugas akhir hanya pada aspek distribusi beban kerja dan jaringan tanpa membahas aspek keamanan, manajemen energi, atau interoperabilitas antar perangkat.
+\item   Data lalu lintas yang digunakan bersumber dari skenario simulasi, bukan data operasional langsung dari sistem IIoT yang sebenarnya.
+\item   Perbandingan kinerja akan dilakukan antara mekanisme \textit{Lightweight Load Balancing} yang diusulkan dengan metode \textit{load balancing} konvensional yang umum digunakan dalam literatur.
+\end{enumerate}
+
+% --- Metodologi Pengerjaan TA ---
+\section{Metodologi}
+Tugas akhir ini menggunakan metodologi \textit{Design Science Research} (DSR) karena berfokus pada perancangan dan evaluasi artefak ilmiah \cite{researchgate2020_introtodsr} berupa algoritma \textit{Lightweight Load Balancing} untuk mengatasi \textit{bottleneck} oada sistem IIoT. Tahapan pengerjaan tugas akhir meliputi:
+\begin{enumerate}
+\item   Tahapan pertama adalah mengidentifikasi masalah utama yang terjadi pada sistem IIoT, khususnya yang berkaitan dengan \textit{bottleneck} dalam proses distrbusi beban kerja. Aktivitas ini mencakup pengumpulan fakta dari literatur akademik dan studi kasus untuk memahami sumber permasalahan yang menyebabkan penurunan kinerja jaringan, seperti keterbatasan kapasitas \textit{node}, distribusi lalu lintas yang tidak merata, atau keterlambatan pengiriman data. Hasil dari tahap ini adalah pemetaan masalah yang komprehensif dengan solusi \textit{load balancing} yang ringan dan efisien.
+\item   Tahap berikutnya adalah merumuskan tujuan solusi berdasarkan hasil identifikasi masalah. Tujuan ini ditetapkan agar tugas akhir memiliki arah yang jelas dan terukur dalam mencapai hasil yang diharapkan. Secara umum, tugas akhir ini bertujuan untuk merancang \textit{Lightweight Load Balancing} yang dapat mendistribusikan beban kerja antar \textit{node} secara efisien, mengurangi latensi jaringan, dan menjaga stabilitas kinerja sistem IIoT dengan kompleksitas perhitungan yang minimal. Tujuan yang dirumuskan pada tahap ini juga menjadi dasar dalam menentukan parameter evaluasi seperti tingkat efisiensi, \textit{throughput}, dan \textit{overhead} algoritma yang akan diukur pada tahap pengujian.
+\item   Tahap berikutnya merupakan perancangan dan pengembangan artefak, yaitu algoritma \textit{Lightweight Load Balancing} yang akan menjadi inti dari tugas akhir ini. Proses ini dimulai dengan mendesain arsitektur sistem IIoT sederhana yang merepresentasikan komunikasi antara \textit{node}, \textit{gateway}, dan \textit{fog server}. Selanjutnya dilakukan perancangan algoritma serta perumusan logika distribusi beban yang adaptif terhadap kondisi lalu lintas data. Setelah desain algoritma disusun dalam bentuk model matematis atau \textit{pseudocode}, artefak diimplementasikan melalui lingkungan simulasi. Hasil dari tahap ini adalah artefak yang siap digunakan untuk pengujian dan evaluasi kinerja.
+\item   Tahap demonstrasi bertujuan untuk menunjukkan bagaimana artefak yang dikembangkan dapat mengatasi permasalahan yang telah diidentifikasi pada tahap awal. Dalam tahap ini, algoritma \textit{Lightweight Load Balancing} akan diuji. Hasil demonstrasi akan digunakan untuk mengamati perilaku artefak dalam mendistribusikan beban serta membandingkan kingerjanya dengan algoritma \textit{Load Balancing} konvensional yang umum digunakan.
+\item   Tahap terakhir adalah melakukan evaluasi terhadap artefak untuk menilai sejauh mana tujuan tugas akhir telah tercapai. Evaluasi dilakukan dengan mengukur metrik performa seperti latensi, \textit{throughput}, dan \textit{overhead} komunikasi. Selain itu, dilakukan analisis perbandingan antara algoritma yang diusulkan dan metode \textit{load balancing} konvensional untuk menilai peningkatan efisiensi. Hasil dari tahap ini menjadi dasar dalam penarikan kesimpulan.
+\end{enumerate}

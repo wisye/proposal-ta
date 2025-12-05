@@ -1,0 +1,362 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{cms/global//global/global}
+    \entry{ieee2024_access_3516362}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=ddacdb2180ed5ca7a73650fc0ddab809}{%
+           family={Ala’anzy},
+           familyi={A\bibinitperiod},
+           given={Mohammed\bibnamedelima Alaa},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ca3bdafb1e762677f7247ffab4bf59de}{%
+           family={Zhanuzak},
+           familyi={Z\bibinitperiod},
+           given={Raiymbek},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c0e7e891adb79197ba89d681f60279f2}{%
+           family={Akhmedov},
+           familyi={A\bibinitperiod},
+           given={Ramis},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6a30156d64b96e9acf157d2e4143b7d5}{%
+           family={Mohamed},
+           familyi={M\bibinitperiod},
+           given={Nader},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2f429309ca47da01d25958a063ac136c}{%
+           family={Al-Jaroodi},
+           familyi={A\bibinithyphendelim J\bibinitperiod},
+           given={Jameela},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{055e965f70d53825b1e01c7004fb7b12}
+      \strng{fullhash}{bd699d92a0f8414b2d0f83e1ede01b4b}
+      \strng{bibnamehash}{bd699d92a0f8414b2d0f83e1ede01b4b}
+      \strng{authorbibnamehash}{bd699d92a0f8414b2d0f83e1ede01b4b}
+      \strng{authornamehash}{055e965f70d53825b1e01c7004fb7b12}
+      \strng{authorfullhash}{bd699d92a0f8414b2d0f83e1ede01b4b}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Dynamic Load Balancing for Enhanced Network Performance in IoT-Enabled Smart Healthcare With Fog Computing}
+      \field{volume}{12}
+      \field{year}{2024}
+      \field{pages}{188957\bibrangedash 188975}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1109/ACCESS.2024.3516362
+      \endverb
+      \keyw{Medical services;Internet of Things;Cloud computing;Real-time systems;Edge computing;Computer architecture;Monitoring;Delays;Resource management;Load management;Fog computing;health monitoring;IoT;latency;load balancing;network usage}
+    \endentry
+    \entry{researchgate2020_introtodsr}{inbook}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=12c8a93a870d1bc7a6de117db0e7f71d}{%
+           family={Brocke},
+           familyi={B\bibinitperiod},
+           given={Jan\bibnamedelima vom},
+           giveni={J\bibinitperiod\bibinitdelim v\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d9ddca3b1b7af0f96d62a62424bd939a}{%
+           family={Hevner},
+           familyi={H\bibinitperiod},
+           given={Alan},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=49b9d2bfb4f6405fb255c47831e440ec}{%
+           family={Maedche},
+           familyi={M\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9cebafea24306d429d193cc87fd3fb14}
+      \strng{fullhash}{9cebafea24306d429d193cc87fd3fb14}
+      \strng{bibnamehash}{9cebafea24306d429d193cc87fd3fb14}
+      \strng{authorbibnamehash}{9cebafea24306d429d193cc87fd3fb14}
+      \strng{authornamehash}{9cebafea24306d429d193cc87fd3fb14}
+      \strng{authorfullhash}{9cebafea24306d429d193cc87fd3fb14}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-3-030-46780-7}
+      \field{month}{09}
+      \field{title}{Introduction to Design Science Research}
+      \field{year}{2020}
+      \field{pages}{1\bibrangedash 13}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1007/978-3-030-46781-4_1
+      \endverb
+    \endentry
+    \entry{dazn_alb_algorithms_medium}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b09c5ff629ddea42d622a8141f36644d}{%
+           family={{DAZN Tech}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{b09c5ff629ddea42d622a8141f36644d}
+      \strng{fullhash}{b09c5ff629ddea42d622a8141f36644d}
+      \strng{bibnamehash}{b09c5ff629ddea42d622a8141f36644d}
+      \strng{authorbibnamehash}{b09c5ff629ddea42d622a8141f36644d}
+      \strng{authornamehash}{b09c5ff629ddea42d622a8141f36644d}
+      \strng{authorfullhash}{b09c5ff629ddea42d622a8141f36644d}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Medium blog post}
+      \field{title}{AWS Application Load Balancer Algorithms}
+      \field{urlday}{5}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2020}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://medium.com/dazn-tech/aws-application-load-balancer-algorithms-765be2eca158
+      \endverb
+      \verb{url}
+      \verb https://medium.com/dazn-tech/aws-application-load-balancer-algorithms-765be2eca158
+      \endverb
+    \endentry
+    \entry{ieee2015_access_7123563}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=8868a3dff96deabbbb427b120f6f2281}{%
+           family={Al-Fuqaha},
+           familyi={A\bibinithyphendelim F\bibinitperiod},
+           given={Ala},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=05189762dbb0ad87814451304904fe83}{%
+           family={Guizani},
+           familyi={G\bibinitperiod},
+           given={Mohsen},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e9633357f28c5a519b419b285ed60085}{%
+           family={Mohammadi},
+           familyi={M\bibinitperiod},
+           given={Mehdi},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=78f10d0d58461308e357653e5408e067}{%
+           family={Aledhari},
+           familyi={A\bibinitperiod},
+           given={Mohammed},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=50592cee80fe18e8e597d8115457af3a}{%
+           family={Ayyash},
+           familyi={A\bibinitperiod},
+           given={Moussa},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5a6233599e8a5aa0330c923abaa12bc8}
+      \strng{fullhash}{8ad1c27d8da8a64306a95163916d383f}
+      \strng{bibnamehash}{8ad1c27d8da8a64306a95163916d383f}
+      \strng{authorbibnamehash}{8ad1c27d8da8a64306a95163916d383f}
+      \strng{authornamehash}{5a6233599e8a5aa0330c923abaa12bc8}
+      \strng{authorfullhash}{8ad1c27d8da8a64306a95163916d383f}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{IEEE Communications Surveys \& Tutorials}
+      \field{number}{4}
+      \field{title}{Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications}
+      \field{volume}{17}
+      \field{year}{2015}
+      \field{pages}{2347\bibrangedash 2376}
+      \range{pages}{30}
+      \verb{doi}
+      \verb 10.1109/COMST.2015.2444095
+      \endverb
+      \keyw{Internet of things;Computer architecture;Radiofrequency identification;Intelligent sensors;Mobile communication;Internet of things;IoT;CoAP;MQTT;AMQP;XMPP;DDS;mDNS;IoT Gateway;Internet of Things (IoT);CoAP;MQTT;AMQP;XMPP;DDS;mDNS;IoT gateway}
+    \endentry
+    \entry{geeksforgeeks_loadbalancing}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f1e069787ece74531d112559945c6871}{%
+           family={{GeeksforGeeks}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{f1e069787ece74531d112559945c6871}
+      \strng{fullhash}{f1e069787ece74531d112559945c6871}
+      \strng{bibnamehash}{f1e069787ece74531d112559945c6871}
+      \strng{authorbibnamehash}{f1e069787ece74531d112559945c6871}
+      \strng{authornamehash}{f1e069787ece74531d112559945c6871}
+      \strng{authorfullhash}{f1e069787ece74531d112559945c6871}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.geeksforgeeks.org/computer-networks/network-load-balancing-round-robin-vs-least-connections/}}
+      \field{note}{Last updated: 23 Jul 2025}
+      \field{title}{Network Load Balancing: Round Robin vs Least Connections}
+      \field{year}{2025}
+    \endentry
+    \entry{researchgate2022_loadbalancinginfogcomputing}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=91ad76ceba1aa6e209bc3ad70770ba40}{%
+           family={Haghi\bibnamedelima Kashani},
+           familyi={H\bibinitperiod\bibinitdelim K\bibinitperiod},
+           given={Mostafa},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d3882456954a621fb8a6e46aa1b69e2b}{%
+           family={Mahdipour},
+           familyi={M\bibinitperiod},
+           given={Ebrahim},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{77c86f231f45faf0b018964f3747a9cd}
+      \strng{fullhash}{77c86f231f45faf0b018964f3747a9cd}
+      \strng{bibnamehash}{77c86f231f45faf0b018964f3747a9cd}
+      \strng{authorbibnamehash}{77c86f231f45faf0b018964f3747a9cd}
+      \strng{authornamehash}{77c86f231f45faf0b018964f3747a9cd}
+      \strng{authorfullhash}{77c86f231f45faf0b018964f3747a9cd}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{IEEE Transactions on Services Computing}
+      \field{month}{05}
+      \field{title}{Load Balancing Algorithms in Fog Computing}
+      \field{year}{2022}
+      \field{pages}{1\bibrangedash 18}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1109/TSC.2022.3174475
+      \endverb
+    \endentry
+    \entry{mdpi2024_machines_760}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=2835181db1771fa931c18c3291af90ba}{%
+           family={Llopis},
+           familyi={L\bibinitperiod},
+           given={Javier},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=69a4a68bf932269c921f2c911e464dbc}{%
+           family={Lacasa},
+           familyi={L\bibinitperiod},
+           given={Antonio},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=289cb00ac8e67dd9f08004c758f8e312}{%
+           family={Montés},
+           familyi={M\bibinitperiod},
+           given={Nicolás},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=797d76d8e6b1ff8d36805df096e95482}{%
+           family={Garcia},
+           familyi={G\bibinitperiod},
+           given={Eduardo},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6192ba6ab015f7abc79456a1a46644e6}
+      \strng{fullhash}{2459a582cadf71695adcd3a534120908}
+      \strng{bibnamehash}{2459a582cadf71695adcd3a534120908}
+      \strng{authorbibnamehash}{2459a582cadf71695adcd3a534120908}
+      \strng{authornamehash}{6192ba6ab015f7abc79456a1a46644e6}
+      \strng{authorfullhash}{2459a582cadf71695adcd3a534120908}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Machines}
+      \field{note}{Accessed: 2025-10-22}
+      \field{number}{11}
+      \field{title}{I3oT (Industrializable Industrial Internet of Things) Tool for Continuous Improvement in Production Line Efficiency by Means of Sub-Bottleneck Detection Method}
+      \field{volume}{12}
+      \field{year}{2024}
+      \field{pages}{760}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/machines12110760
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2075-1702/12/11/760
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2075-1702/12/11/760
+      \endverb
+    \endentry
+    \entry{researchgate2018_fogcomputing}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=65496f57a91f378982c8c2e9e73d58bf}{%
+           family={Saad},
+           familyi={S\bibinitperiod},
+           given={Muhammad},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{65496f57a91f378982c8c2e9e73d58bf}
+      \strng{fullhash}{65496f57a91f378982c8c2e9e73d58bf}
+      \strng{bibnamehash}{65496f57a91f378982c8c2e9e73d58bf}
+      \strng{authorbibnamehash}{65496f57a91f378982c8c2e9e73d58bf}
+      \strng{authornamehash}{65496f57a91f378982c8c2e9e73d58bf}
+      \strng{authorfullhash}{65496f57a91f378982c8c2e9e73d58bf}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{International Journal of Computer Applications}
+      \field{month}{04}
+      \field{title}{Fog Computing and Its Role in the Internet of Things: Concept, Security and Privacy Issues}
+      \field{volume}{180}
+      \field{year}{2018}
+      \field{pages}{7\bibrangedash 9}
+      \range{pages}{3}
+      \verb{doi}
+      \verb 10.5120/ijca2018916829
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

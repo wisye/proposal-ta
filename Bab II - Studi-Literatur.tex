@@ -1,0 +1,41 @@
+% ==========================================
+% BAB II STUDI LITERATUR
+% ==========================================
+\chapter{STUDI LITERATUR}
+\label{chap:studi-literatur}
+
+\section{\textit{Load Balancer}}
+Konsep \textit{load balancer} muncul sebagai solusi untuk mengatasi masalah \textit{bottleneck} pada jaringan dan sistem. \textit{Load balancer} adalah mekanisme yang mendistribusikan beban kerja secara merata di antara beberapa sumber daya, seperti server atau perangkat jaringan, untuk memastikan bahwa tidak ada satu sumber daya pun yang terbebani secara berlebihan. Dengan mendistribusikan beban kerja secara efisien, \textit{load balancer} dapat meningkatkan kinerja sistem, mengurangi latensi, dan meningkatkan keandalan jaringan \cite{ieee2015_access_7123563}. Untuk memberikan gambaran visual mengenai mekanisme dasar \textit{load balancing}, \ref{gambar:load_balancer} menunjukan contoh arsitektur dasar \textit{load balancer}. Oleh karena itu, \textit{load balancer} sangat penting dalam lingkungan jaringan yang dinamis dan kompleks.
+
+\begin{figure}[h]
+	\centering
+  \captionsetup{justification=centering}
+    	\includegraphics[width=0.7\textwidth]{image/load_balancer.png}
+	\caption{Contoh arsitektur dasar \textit{load balancer} dalam sistem komputasi terdistribusi \cite{dazn_alb_algorithms_medium}}
+	\label{gambar:load_balancer}
+\end{figure}
+
+\section{Arsitektur \textit{Load Balancing} dalam IoT dan \textit{Fog Computing}}
+Untuk mendukung kinerja \textit{load balancing} yang efisien, arsitektur jaringan memainkan peranan penting. Arsitektur IoT modern umumnya terbagi menjadi tiga lapisan utama: \textit{terminal, fog, }dan \textit{cloud} \cite{researchgate2018_fogcomputing}. Lapisan \textit{terminal} terdiri dari perangkat IoT yang mengumpulkan data dari lingkungan sekitar. Data ini kemudian dikirim ke lapisan \textit{fog}, yang berfungsi sebagai perantara antara perangkat IoT dan \textit{cloud}. Lapisan \textit{fog} bertanggung jawab untuk memproses data secara lokal, mengurangi latensi, dan menyediakan layanan yang lebih cepat. Akhirnya, data yang telah diproses dapat dikirim ke lapisan \textit{cloud} untuk penyimpanan jangka panjang dan analisis lebih lanjut. Visualisasi arsitektur \textit{fog computing} dapat dilihat pada Gambar \ref{gambar:fog_computing}. Integrasi \textit{fog computing} memungkinkan penanganan data secara desentralisasi sehingga sistem tidak bergantung pada satu server pusat yang berpotensi menjadi titik \textit{bottleneck}. Oleh karena itu, arsitektur ini sangat mendukung implementasi \textit{load balancing} yang efektif dalam lingkungan IoT.
+
+\begin{figure}[h]
+	\centering
+  \captionsetup{justification=centering}
+    	\includegraphics[width=0.7\textwidth]{image/TA_fog_architecture.png}
+	\caption{Arsitektur \textit{fog computing}}
+	\label{gambar:fog_computing}
+\end{figure}
+
+
+\section{Teknik dan Algoritma \textit{Load Balancing}}
+Teknik dan algoritma \textit{load balancing} yang digunakan dalam sistem IoT dan \textit{fog computing} sangat beragam. Beberapa teknik umum meliputi \textit{round robin} dan \textit{least connections}. \textit{Round robin} mendistribusikan permintaan secara berurutan ke setiap server dalam daftar, sementara \textit{least connections} mengarahkan permintaan ke server dengan jumlah koneksi aktif paling sedikit \cite{geeksforgeeks_loadbalancing}. Selain itu, algoritma seperti \textit{Lightweight Load Balancing} pada arsitektur \textit{Edge-Fog-Cloud} juga dikembangkan untuk meminimalkan kompleksitas komputasi tanpa mengorbankan distribusi beban \cite{researchgate2022_loadbalancinginfogcomputing}. Pendekatan ini sangat relevan bagi sistem industri dengan sumber daya terbatas dan kebutuhan latensi rendah.
+
+\section{Implementasi Load Balancing dalam Industrial \textit{Internet of Things} (IIoT)}
+Dalam konteks IIoT, \textit{load balancing} menjadi semakin penting karena lingkungan industri menuntut ketersediaan tinggi, reliabilitas, dan waktu respons yang rendah. Dengan demikian, penerapan \textit{ lightweight load balancing} dalam IIoT menjadi arah pengembangan yang menjanjikan karena mampu mencegah \textit{bottleneck} tanpa menambah kompleksitas algoritma.
+
+\section{Penelitian Terkait}
+Berbagai penelitian telah mengkaji teknik \textit{load balancing} pada lingkungan IoT dan \textit{fog computing}. Penelitian oleh \cite{ieee2024_access_3516362} menunjukkan bahwa pendekatan \textit{dynamic load balancing} dapat meningkatkan efisiensi sistem dengan memanfaatkan kondisi jaringan secara \textit{real-time}. Namun, penelitian ini juga mengindikasikan bahwa kompleksitas pemantauan dan analisis dapat menjadi hambatan dalam implementasi pada perangkat dengan sumber daya terbatas.
+\newline\newline
+Sementara itu, penelitian oleh \cite{researchgate2022_loadbalancinginfogcomputing} memperlihatkan pentingnya algoritma yang mempertimbangkan efisiensi komputasi, terutama pada perangkat dengan kapasitas yang kecil. Penelitian ini menunjukkan bahwa pendekatan \textit{lightweight load balancing} dapat memberikan solusi yang lebih sederhana namun tetap efektif dalam mengatasi masalah \textit{bottleneck}
+\newline\newline
+Penelitian mengenai IoT secara umum oleh \cite{ieee2015_access_7123563} membahas arsitektur dan protokol IoT yang menjadi dasar dari komunikasi data yang efisien. Selain itu, \cite{mdpi2024_machines_760} memperkenalkan pendekatan industrialisasi IIoT pada \textit{production line} yang relevan dengan konteks manajemen beban kerja dalam sistem industri. Studi-studi ini memberikan landasan teoritis yang kuat untuk pengembangan solusi \textit{load balancing} yang sesuai dengan kebutuhan IIoT.

@@ -1,0 +1,94 @@
+% ==========================================
+% BAB IV DESAIN KONSEP SOLUSI
+% ==========================================
+\chapter{DESAIN KONSEP SOLUSI}
+\label{chap:desain-konsep-solusi}
+
+\section{Desain Konseptual Sistem Saat Ini (\textit{Before})}
+Pada sistem IIoT konvensional berbasis arsitektur \textit{Terminal-Fog-Cloud}, distribusi beban kerja terjadi secara pasif tanpa mekanisme \textit{load balancing} yang adaptif. Penempatan tugas (\textit{task allocation}) terjadi secara langsung dari \textit{node terminal} ke \textit{fog} terdekat tanpa mempertimbangkan kondisi aktual seperti:
+\begin{enumerate}
+\item Jumlah antrian pada setiap \textit{node fog}.
+\item Tingkat pemanfaatan CPU/memori.
+\item Tingkat koneksi aktif
+\item Kondisi jaringan yang berubah-ubah.
+\end{enumerate}
+Berdasarkan \cite{ieee2024_access_3516362}, pola tersebut dapat memicu:
+\begin{enumerate}
+\item \textit{Bottleneck} pada \textit{node fog} tertentu yang menerima beban berlebih.
+\item Latensi tinggi akibat antrian tugas yang tidak terdistribusi merata.
+\item Penurunan \textit{throughput} sistem secara keseluruhan.
+\item Potensi kegagalan sistem jika \textit{node fog} yang terbebani mengalami overload.
+\end{enumerate}
+
+\section{Desain Konsep Solusi (\textit{After})}
+Berbeda dari pendekatan dinamis \cite{ieee2024_access_3516362} yang menggunakan \textit{monitoring} dan analisis kompleks, solusi yang diusulkan di tugas akhir ini mengadopsi prinsip yang lebih ringan namun tetap adaptif. Komponen utama dari desain konsep solusi ini meliputi:
+\begin{enumerate}
+\item \textit{Lightweight Monitoring}\\
+Berdasarkan jurnal \cite{ieee2024_access_3516362}, \textit{dynamic load balancing} biasanya membutuhkan pengukuran \textit{bandwidth}, kondisi jaringan, kapasitas komputasi, dan pola lalu lintas secara \textit{real-time}. Namun, dalam pendekatan \textit{lightweight}, hanya metrik dasar seperti jumlah koneksi aktif, estimasi antrian tugas, dan perkiraan kapasitas minimal \textit{node}. Metrik-metrik tersebut dipilih karena mudah untuk diperoleh secara lokal tanpa memerlukan komunikasi antarnode, tidak membutuhkan perhitungan statistik, dan merepresentasikan kondisi beban secara langsung. Pendekatan ini mengurangi \textit{overhead} pemantauan tanpa mengorbankan kemampuan adaptasi.
+\item \textit{Lightweight Decision Engine}\\
+Strategi penentuan \textit{node fog} oleh \cite{ieee2024_access_3516362} mempertimbangkan banyak parameter jaringan. Solusi usulan menggunakan logika sederhana yang mengarahkan tugas ke \textit{node} dengan beban terendah dan menghindari \textit{node} yang mendekati kapasitas maksimum tanpa analisis parameter yang kompleks. Hal ini memungkinkan distribusi beban yang stabil dengan perhitungan minimal.
+\item Distribusi Beban Adaptif\\
+Mekanisme adaptif ini tetap mengacu pada prinsip dasar dari sistem \textit{dynamic load balancing} oleh \cite{ieee2024_access_3516362}, yaitu mendistribusikan beban secara \textit{real-time} berdasarkan kondisi terkini. Namun, desain untuk tugas akhir menghindari beban komputasi berat, sehingga cocok untuk IIoT skala kecil/menengah.
+\end{enumerate}
+
+Dalam sistem ini, penentuan status beban \textit{node} akan menggunakan \textit{threshold} yang ditetapkan berdasarkan hasil eksperimen untuk mendeteksi kondisi \textit{overload} pada \textit{node fog}. Jika beban melebihi ambang batas, \textit{node fog} tersebut akan dihindari untuk menerima tugas baru sehingga sistem dapat menghindari pembentukan \textit{bottleneck}.
+\newline\newline
+Mengacu pada daftar algoritma \textit{load balancing} oleh \cite{researchgate2022_loadbalancinginfogcomputing}, \textit{heuristic methods} merupakan kategori yang paling sesuai untuk pendekatan \textit{lightweight} karena berkompleksitas rendah dan tidak membutuhkan analisis \textit{multi-parameter}. Pada tugas akhir ini, mekanisme \textit{lightweight load balancing} mengadopsi prinsip \textit{heuristic scheduling} dengan memilih \textit{node} tujuan berdasarkan metrik ringan seperti jumlah \textit{request} aktif atau panjang antrian. Pendekatan ini lebih efisien dibandingkan metode \textit{metaheuristic} atau \textit{machine learning} serta lebih ideal untuk perangkat \textit{fog/edge} yang memiliki keterbatasan komputasi. \textit{Flowchart} algoritma ditunjukkan pada Gambar \ref{gambar:flowchart_algoritma}.
+
+\begin{figure}[h]
+	\centering
+  \captionsetup{justification=centering}
+    	\includegraphics[width=0.7\textwidth]{image/TA_Flowchart_LLB.drawio.png}
+	\caption{\textit{Flowchart} Algoritma}
+	\label{gambar:flowchart_algoritma}
+\end{figure}
+
+\section{Model Konseptual (\textit{Before} and \textit{After})}
+
+Model konseptual dari sistem IIoT konvensional (\textit{Before}) dapat dilihat pada Gambar \ref{gambar:model_konseptual_before}. Sedangkan model konseptual dari solusi tugas akhir (\textit{After}) dapat dilihat pada Gambar \ref{gambar:model_konseptual_after}.
+
+\begin{figure}[h]
+	\centering
+  \captionsetup{justification=centering}
+    	\includegraphics[width=0.7\textwidth]{image/TA_before.png}
+	\caption{Model Konseptual Sistem IIoT Konvensional (\textit{Before})}
+	\label{gambar:model_konseptual_before}
+\end{figure}
+
+Pada kondisi sebelum penerapan solusi, arsitektur IIoT menggunakan pola komunikasi langsung antara perangkat \textit{terminal} dan \textit{node fog} tanpa mekanisme pengaturan beban. Hal ini menyebabkan distribusi trafik yang tidak merata. Beberapa \textit{node fog} menerima permintaan jauh lebih banyak dibandingkan \textit{node} lainnya. Akibatnya, muncul kondisi \textit{overload} pada satu \textit{node}, sementara \textit{node} lain berada dalam keadaan \textit{idle} atau \textit{underutilized}, sehingga pemanfaatan sumber daya menjadi tidak optimal. Ketidakseimbangan beban ini meningkatkan latensi, menurunkan \textit{throughput}, dan berpotensi menimbulkan \textit{bottleneck} pada jalur pemrosesan data.
+
+\begin{figure}[h]
+	\centering
+  \captionsetup{justification=centering}
+    	\includegraphics[width=0.7\textwidth]{image/TA_after.png}
+	\caption{Model Konseptual Tugas Akhir (\textit{After})}
+	\label{gambar:model_konseptual_after}
+\end{figure}
+
+Setelah penerapan \textit{lightweight load balancing}, alur komunikasi pada lapisan \textit{terminal} dan \textit{fog} menjadi lebih teratur melalui penambahan komponen pengatur beban. Komponen ini melakukan pemantauan ringan terhadap kondisi \textit{node fog} dan menentukan tujuan pengiriman permintaan secara dinamis berdasarkan beban terendah. Perubahan ini menghasilkan distribusi kerja yang lebih seimbang pada seluruh \textit{node fog} sehingga setiap node menerima beban yang proporsional dan dapat menghindari kondisi \textit{overload} maupun \textit{idle}.
+
+\section{Perbedaan Konseptual dengan Pendekatan pada Jurnal Terkait}
+
+Perbedaan utama antara solusi tugas akhir ini dengan pendekatan pada jurnal \cite{ieee2024_access_3516362} terletak pada kompleksitas dan tujuan dari mekanisme \textit{load balancing}. Perbedaan dapat dilihat pada Tabel \ref{tbl:perbedaan_konspetual}.
+
+\begin{table}[h]
+  \begin{tabular}{ | p{3.25cm} | p{4cm} | p{4cm} |}
+	\hline
+    \textbf{Aspek} & \textbf{Pendekatan \cite{ieee2024_access_3516362}} & \textbf{Solusi Tugas Akhir} \\
+    \hline
+    Jenis \textit{Monitoring} & Komprehensif (\textit{bandwidth}, \textit{delay}, CPU, memori) & Minimal (\textit{request} aktif \& antrian) \\
+    \hline
+    Kompleksitas Algoritma & Tinggi (\textit{dynamic}, \textit{multi-parameter}) & Rendah (\textit{lightweight}, \textit{single metric}) \\
+    \hline
+    Tujuan Utama & Maksimalisasi \textit{Quality of Service} pada \textit{smart healthcare} & Minimalisasi \textit{overhead} dan \textit{bottleneck} di IIoT \\
+    \hline
+    \textit{Overhead} Sistem & Tinggi & Rendah \\
+    \hline
+    Aplikasi & \textit{Smart Healthcare} (\textit{edge-fog}) & IIoT (\textit{terminal-fog-cloud}) \\
+    \hline
+    Fokus Masalah & \textit{Adaptive real-time network conditions} & Keseimbangan beban dengan komputasi minimal \\
+    \hline
+  \end{tabular}
+\caption{Tabel Perbedaan Konseptual dengan Pendekatan pada Jurnal Terkait}
+\label{tbl:perbedaan_konspetual}
+\end{table}

@@ -1,0 +1,43 @@
+% ==========================================
+% BAB V RENCANA SELANJUTNYA
+% ==========================================
+\chapter{RENCANA SELANJUTNYA}
+\label{chap:rencana-selanjutnya}
+
+\section{Rencana Implementasi}
+Implementasi dari tugas akhir ini akan memerlukan lingkungan dan alat yang berupa:
+\begin{enumerate}
+\item Perangkat Keras\\
+ESP32 akan digunakan sebagai \textit{node terminal} dengan beberapa sensor sederhana seperti sensor suhu dan kelembapan.
+\item Lingkungan Pengembangan\\
+Untuk pengembangan, akan dibutuhkan laptop dengan sistem operasi Linux/Windows untuk pemrograman dan simulasi. Bahasa pemrograman yang akan digunakan adalah C atau Python, tergantung pada kebutuhan spesifik dari algoritma \textit{lightweight load balancing}. 
+\item Skenario dan \textit{Dataset}\\
+Skenario trafik IIoT (dari hasil literatur atau hasil buatan sendiri) akan dibutuhkan untuk simulasi. Selain itu, representasi \textit{node fog} dan \textit{edge} dalam bentuk objek simulasi juga diperlukan.
+\item Konfigurasi Sistem\\
+Sistem simulasi akan dikonfigurasi untuk merepresentasikan arsitektur IIoT dengan jumlah 1-5 \textit{node fog} dan 10-20 \textit{node edge}. Parameter seperti batas kapasitas \textit{node}, jumlah \textit{request} aktif, \textit{delay} jaringan antar \textit{node}, dan \textit{load generation rate} akan diatur sesuai dengan skenario yang telah ditentukan.
+\item Biaya\\
+Pengembangan akan dilakukan menggunakan \textit{software open source} dan \textit{Cloud VM} yang kurang lebih seharga Rp 50.000,00 per bulan untuk kebutuhan simulasi.
+\end{enumerate}
+
+Setelah itu, langkah implementasi meliputi:
+\begin{enumerate}
+\item Implementasi Arsitektur Simulasi IIoT\\
+Membangun lingkungan simulasi yang merepresentasikan arsitektur IIoT dengan membuat model \textit{terminal-fog-cloud} dan membuat \textit{node} yang sesuai.
+\item Implementasi Algoritma \textit{Lightweight Load Balancing}\\
+Mengembangkan algoritma \textit{lightweight load balancing} berdasarkan desain konsep yang telah dibuat dengan menambahkan mekanisme \textit{monitoring} dan \textit{decision engine}.
+\item Integrasi dan Pengujian Awal\\
+Mengintegrasikan algoritma ke dalam lingkungan simulasi dan melakukan pengujian awal untuk memastikan bahwa sistem berjalan sesuai harapan.
+\end{enumerate}
+
+\section{Pengujian dan Evaluasi}
+Setelah implementasi selesai, tahap berikutnya adalah pengujian dan evaluasi.
+Pertama akan dilakukan verifikasi untuk memastikan bahwa algoritma berfungsi sesuai dengan desain konsep. Setelah itu, dilakukan pengujian kinerja dengan mengukur metrik seperti latensi, \textit{throughput}, dan \textit{overhead} komputasi pada berbagai skenario trafik IIoT. Hasil pengujian akan dibandingkan dengan algoritma \textit{load balancing} konvensional untuk menilai peningkatan kinerja yang diperoleh dari pendekatan \textit{lightweight load balancer}.
+
+\section{Ringkasan Rencana}
+Rencana selanjutnya dalam tugas akhir ini terdiri dari:
+\begin{enumerate}
+\item Implementasi lingkungan simulasi IIoT yang mencakup pembuatan \textit{node} dan konfigurasi parameter sistem.
+\item Pengembangan dan integrasi algoritma \textit{lightweight load balancing} ke dalam lingkungan simulasi.
+\item Pengujian dan evaluasi kinerja algoritma berdasarkan metrik seperti latensi, \textit{throughput}, dan \textit{overhead} komputasi.
+\item Membandingkan hasil dengan algoritma \textit{load balancing} konvensional.
+\end{enumerate}
